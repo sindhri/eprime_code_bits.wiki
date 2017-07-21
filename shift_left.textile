@@ -95,3 +95,22 @@ a9.clear
 a9.draw
 
 End If
+
+
+If need_to_shift = True Then
+	c.setAttrib "clearbuttonx", 180-shift
+	c.setAttrib "pbuttonx", 285-shift
+	c.setAttrib "balloonx", 274 - shift
+Else
+	c.setAttrib "clearbuttonx", 180
+	c.setAttrib "pbuttonx", 285
+	c.setAttrib "balloonx", 274
+End If
+
+If need_to_shift = True Then
+	c.setAttrib "remainSignx", 281 - shift
+	c.setAttrib "cuex", 281 - shift
+Else
+	c.setAttrib "remainSignx", 281
+	c.setAttrib "cuex", 281
+End If
