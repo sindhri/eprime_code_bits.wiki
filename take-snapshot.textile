@@ -1,0 +1,6 @@
+Set cnvs = Display.canvas
+If take_snapshots = True Then
+	cnvs.saveimage "picture_snapshots/snapshot" & CStr(snapshots_count) & ".jpg"
+	snapshots_count = snapshots_count + 1
+End If
+Set cnvs = Nothing
