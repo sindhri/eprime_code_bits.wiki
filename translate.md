@@ -1,3 +1,4 @@
+```
     Function translate_fillin_input(sentence As String) As String
 	Dim result As String
 	Dim m As Integer
@@ -57,3 +58,4 @@
 	Wend
 	translate_fillin_input = result
     End Function
+```
