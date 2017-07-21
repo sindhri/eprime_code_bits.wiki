@@ -1,4 +1,4 @@
-Function translate_fillin_input(sentence As String) As String
+    Function translate_fillin_input(sentence As String) As String
 	Dim result As String
 	Dim m As Integer
 	result = ""
@@ -56,4 +56,4 @@ Function translate_fillin_input(sentence As String) As String
 '		debug.print "current result is: " & result
 	Wend
 	translate_fillin_input = result
-End Function
+    End Function
