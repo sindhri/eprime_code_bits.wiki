@@ -1,3 +1,4 @@
+```
 Sub HitTest3(Stimulus As slide, button_advance As String)
 
 Mouse.ShowCursor True
@@ -28,3 +29,4 @@ Loop Until gotoNext = True
 Mouse.ShowCursor False
 sleep(100)
 End Sub
+```
